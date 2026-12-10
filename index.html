@@ -1,39 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Remindly: Alarm, Task &amp; To-Do</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remindly: Alarm, Task &amp; To-Do – Loud Alarm &amp; Bill Reminder App</title>
+  <meta name="description" content="Smart daily reminder app, full-screen loud alarm clock, voice task entry, and recurring bill &amp; EMI tracker for Android. Works offline with no sign-in required.">
+  <meta name="keywords" content="Remindly app, loud alarm clock Android, task reminder, voice reminder, bill reminder, EMI tracker, MOT reminder, bedside clock">
+  <link rel="canonical" href="https://github.io">
+  <link rel="icon" type="image/png" href="icon.png">
+  <meta property="og:title" content="Remindly: Alarm, Task &amp; To-Do">
+  <meta property="og:description" content="Full-screen loud alarm clock, voice reminders, recurring bill planner, and bedside nightstand clock for Android.">
+  <meta property="og:image" content="https://github.io">
+  <meta property="og:url" content="https://github.io">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Remindly: Alarm, Task & To-Do",
+    "operatingSystem": "Android",
+    "applicationCategory": "ProductivityApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "downloadUrl": "https://google.com"
+  }
+  </script>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: #1f2937; line-height: 1.6; }
-    h1 { margin-bottom: 8px; }
-    a.btn { display: inline-block; margin-top: 16px; padding: 12px 20px; background: #111827; color: #fff; text-decoration: none; border-radius: 10px; font-weight: 600; }
-    p.muted { color: #6b7280; font-size: 14px; margin-top: 28px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    header { text-align: center; padding: 52px 20px 36px; background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 100%); }
+    .logo { width: 92px; height: 92px; border-radius: 22px; box-shadow: 0 10px 24px rgba(37,99,235,0.18); margin-bottom: 18px; }
+    h1 { font-size: 2rem; font-weight: 800; margin-bottom: 12px; }
+    .lead { max-width: 640px; margin: 0 auto 26px; color: #475569; font-size: 1.08rem; }
+    .btn { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; font-weight: 700; padding: 14px 28px; border-radius: 14px; box-shadow: 0 8px 20px rgba(37,99,235,0.25); }
+    .btn:hover { background: #1d4ed8; }
+    .sub { margin-top: 14px; font-size: 0.9rem; color: #64748b; }
+    .shots { max-width: 540px; margin: 24px auto 48px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 18px; }
+    .shots img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 8px 24px rgba(15,23,42,0.12); border: 1px solid #e2e8f0; display: block; }
+    h2 { text-align: center; font-size: 1.6rem; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-bottom: 48px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 22px; }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { font-size: 0.95rem; color: #475569; }
+    .tags { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px 20px; text-align: center; margin-bottom: 48px; }
+    .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 16px; }
+    .pills span { background: #eff6ff; color: #1d4ed8; font-weight: 600; font-size: 0.9rem; padding: 7px 14px; border-radius: 999px; border: 1px solid #dbeafe; }
+    .faq { max-width: 720px; margin: 0 auto 52px; display: flex; flex-direction: column; gap: 12px; }
+    .faq div { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px 22px; }
+    .faq h3 { font-size: 1.02rem; margin-bottom: 6px; }
+    .faq p { font-size: 0.94rem; color: #475569; }
+    footer { text-align: center; padding: 32px 20px 44px; border-top: 1px solid #e2e8f0; color: #64748b; font-size: 0.92rem; }
+    footer a { color: #2563eb; text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
   </style>
-  <meta name="google-site-verification" content="kPHZEzsD7swoZoiwemHonMBk42c63hOkqSM5uXeDnP4" />
 </head>
 <body>
-  <h1>Remindly: Alarm, Task &amp; To-Do</h1>
-  <p>Reliable alarms with gentle gradual volume, smart snooze, recurring schedules, categories, and home screen widgets.</p>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=com.aistudio.remindly.alarm.todo">Get Remindly on Google Play</a>
-<div style="max-width: 540px; margin: 32px auto; padding: 0 16px;">
-  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
-    <img src="screen1.png" alt="Remindly Loud Alarm Screen" style="width: 100%; height: auto; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); display: block;">
-    <img src="screen2.png" alt="Remindly Task and Bill Planner" style="width: 100%; height: auto; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); display: block;">
-  </div>
-  <img src="screen3.png" alt="Remindly Ambient Bedside Clock" style="width: 100%; height: auto; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); display: block;">
-</div>
-  <h2>Why Choose Remindly?</h2>
-    <ul>
-      <li><strong>Exact-Time Alarms:</strong> Reliable wake-up and task alerts that ring on time even when your screen is locked.</li>
-      <li><strong>Bill, EMI & Service Tracker:</strong> Recurring daily, weekly, monthly, quarterly, and yearly alerts for rent, loan EMIs, insurance, and vehicle maintenance.</li>
-      <li><strong>Gentle Wake-Up & Lock Screen Controls:</strong> Gradual volume ramp-up, flexible snooze options, and any-key silence.</li>
-      <li><strong>Ambient Bedside Clock:</strong> Full-screen night clock mode with dimming and OLED burn-in protection.</li>
-      <li><strong>100% Private & Offline:</strong> Zero sign-in required. Your tasks and schedules stay locally on your device with optional Android Google Drive backup.</li>
-<p>
-  Support: <a href="mailto:dholariyaalpesh@gmail.com">dholariyaalpesh@gmail.com</a> | 
-  <a href=https://sites.google.com/view/remindlyalarmtaskto-doprivacyp/privacy-policy-remindly-alarm-task-to-do
->Privacy Policy</a>
-</p>
+  <header>
+    <div class="wrap">
+      <img src="icon.png" alt="Remindly App Icon" class="logo">
+      <h1>Remindly: Alarm, Task &amp; To-Do</h1>
+      <p class="lead">Smart daily reminder app, full-screen loud alarm clock, voice task input, and recurring bill &amp; calendar planner for Android.</p>
+      <a class="btn" href="https://google.com" target="_blank" rel="noopener">Get Remindly on Google Play</a>
+      <p class="sub">Free on Android &bull; No Sign-In Required &bull; Works Offline</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="shots">
+      <div class="row">
+        <img src="screen1.png" alt="Remindly Loud Alarm Screen">
+        <img src="screen2.png" alt="Remindly Task and Bill Planner">
+      </div>
+      <img src="screen3.png" alt="Remindly Ambient Bedside Clock">
+    </div>
+
+    <h2>Core Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>⏰ Dual Alert Modes</h3>
+        <p>Pick a gentle notification for daily errands or a full-screen loud alarm with custom ringtones, gradual volume ramp-up, snooze, and volume-key silence.</p>
+      </div>
+      <div class="card">
+        <h3>🎙️ Voice Reminder Entry</h3>
+        <p>Tap the microphone and speak naturally to extract the task title, date, time, and alert type in seconds.</p>
+      </div>
+      <div class="card">
+        <h3>🔁 Recurring &amp; Early Alerts</h3>
+        <p>Repeat tasks daily, weekly, monthly, quarterly, or yearly with advance bill alerts 1, 3, 7, or 30 days ahead.</p>
+      </div>
+      <div class="card">
+        <h3>📅 Calendar &amp; .ics Export</h3>
+        <p>Organize tasks by Overdue, Today, Next 7 Days, and Later with color folders, search, undo, and calendar export.</p>
+      </div>
+      <div class="card">
+        <h3>📱 Widget &amp; Bedside Clock</h3>
+        <p>Check upcoming alarms from your home screen widget or use the full-screen digital and analog night clock with burn-in protection.</p>
+      </div>
+      <div class="card">
+        <h3>💾 Private &amp; Offline</h3>
+        <p>Zero account required. Data stays locally on your device with JSON backup/restore and automatic alarm recovery after reboots.</p>
+      </div>
+    </div>
+
+    <div class="tags">
+      <h2>30+ Ready-Made Templates</h2>
+      <p>Set up recurring personal, finance, and vehicle reminders in seconds.</p>
+      <div class="pills">
+        <span>Credit Card Bills</span>
+        <span>Loan EMI</span>
+        <span>Monthly Rent</span>
+        <span>Car Insurance</span>
+        <span>MOT / Vehicle Inspection</span>
+        <span>Vehicle Road Tax</span>
+        <span>Subscriptions</span>
+        <span>Health &amp; Medicine</span>
+      </div>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <div>
+        <h3>Does Remindly work offline without an account?</h3>
+        <p>Yes. No sign-in or password is needed, and all tasks and alarms stay privately on your Android phone.</p>
+      </div>
+      <div>
+        <h3>Will alarms ring when my phone is locked or restarted?</h3>
+        <p>Yes. Remindly uses Android exact alarm scheduling and automatically reschedules active alarms after phone restarts or updates.</p>
+      </div>
+      <div>
+        <h3>Can I back up my reminders?</h3>
+        <p>Yes. You can export and restore local JSON backup files anytime or use Android System Auto Backup.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>Remindly: Alarm, Task &amp; To-Do</strong> &bull; Digital Startup</p>
+    <p style="margin: 10px 0;">
+      <a href="https://google.com" target="_blank" rel="noopener">Google Play</a> &bull;
+      <a href="https://google.com" target="_blank" rel="noopener">Privacy Policy</a> &bull;
+      <a href="mailto:dholariyaalpesh@gmail.com">dholariyaalpesh@gmail.com</a>
+    </p>
+  </footer>
 </body>
 </html>
