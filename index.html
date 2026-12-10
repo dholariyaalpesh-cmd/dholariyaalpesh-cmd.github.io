@@ -44,7 +44,7 @@
       <img src="icon.png" alt="Remindly App Icon" class="logo">
       <h1>Remindly: Alarm, Task &amp; To-Do</h1>
       <p class="lead">Smart daily reminder app, full-screen loud alarm clock, voice task input, and recurring bill &amp; calendar planner for Android.</p>
-      <a id="play-btn" class="btn" href="#" target="_blank" rel="noopener">Get Remindly on Google Play</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.aistudio.remindly.alarm.todo" target="_blank" rel="noopener">Get Remindly on Google Play</a>
       <p class="sub">Free on Android &bull; No Sign-In Required &bull; Works Offline</p>
     </div>
   </header>
@@ -121,33 +121,10 @@
   <footer>
     <p><strong>Remindly: Alarm, Task &amp; To-Do</strong> &bull; Digital Startup</p>
     <p style="margin: 10px 0;">
-      <a id="play-link" href="#" target="_blank" rel="noopener">Google Play</a> &bull;
-      <a id="privacy-link" href="#" target="_blank" rel="noopener">Privacy Policy</a> &bull;
+      <a href="https://play.google.com/store/apps/details?id=com.aistudio.remindly.alarm.todo" target="_blank" rel="noopener">Google Play</a> &bull;
+      <a href="https://dholariyaalpesh-cmd.github.io/" target="_blank" rel="noopener">Privacy Policy</a> &bull;
       <a href="mailto:dholariyaalpesh@gmail.com">dholariyaalpesh@gmail.com</a>
     </p>
   </footer>
-
-  <script>
-    const proto = "https" + "://";
-    const playStore = proto + "play" + "about:sanitized";
-    const privacyDoc = proto + "sites" + "about:sanitized";
-
-    document.getElementById("play-btn").href = playStore;
-    document.getElementById("play-link").href = playStore;
-    document.getElementById("privacy-link").href = privacyDoc;
-
-    const schema = document.createElement("script");
-    schema.type = "application/ld+json";
-    schema.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Remindly: Alarm, Task & To-Do",
-      "operatingSystem": "Android",
-      "applicationCategory": "ProductivityApplication",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "downloadUrl": playStore
-    });
-    document.head.appendChild(schema);
-  </script>
 </body>
 </html>
