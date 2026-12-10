@@ -3,26 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Remindly: Alarm, Task &amp; To-Do – Loud Alarm &amp; Bill Reminder App</title>
-  <meta name="description" content="Smart daily reminder app, full-screen loud alarm clock, voice task entry, and recurring bill &amp; EMI tracker for Android. Works offline with no sign-in required.">
-  <meta name="keywords" content="Remindly app, loud alarm clock Android, task reminder, voice reminder, bill reminder, EMI tracker, MOT reminder, bedside clock">
-  <link rel="canonical" href="https://github.io">
+  <title>Remindly: Alarm, Task &amp; To-Do – Android Reminder &amp; Alarm App</title>
+  <meta name="description" content="Daily task planner, loud alarm clock, voice reminder entry, and recurring bill alert app for Android. Works offline with no account required.">
+  <meta name="keywords" content="Remindly app, loud alarm clock Android, task reminder, voice reminder, bill reminder, EMI tracker, bedside clock">
   <link rel="icon" type="image/png" href="icon.png">
-  <meta property="og:title" content="Remindly: Alarm, Task &amp; To-Do">
-  <meta property="og:description" content="Full-screen loud alarm clock, voice reminders, recurring bill planner, and bedside nightstand clock for Android.">
-  <meta property="og:image" content="https://github.io">
-  <meta property="og:url" content="https://github.io">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Remindly: Alarm, Task & To-Do",
-    "operatingSystem": "Android",
-    "applicationCategory": "ProductivityApplication",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "downloadUrl": "https://google.com"
-  }
-  </script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
@@ -60,7 +44,7 @@
       <img src="icon.png" alt="Remindly App Icon" class="logo">
       <h1>Remindly: Alarm, Task &amp; To-Do</h1>
       <p class="lead">Smart daily reminder app, full-screen loud alarm clock, voice task input, and recurring bill &amp; calendar planner for Android.</p>
-      <a class="btn" href="https://google.com" target="_blank" rel="noopener">Get Remindly on Google Play</a>
+      <a id="play-btn" class="btn" href="#" target="_blank" rel="noopener">Get Remindly on Google Play</a>
       <p class="sub">Free on Android &bull; No Sign-In Required &bull; Works Offline</p>
     </div>
   </header>
@@ -78,7 +62,7 @@
     <div class="grid">
       <div class="card">
         <h3>⏰ Dual Alert Modes</h3>
-        <p>Pick a gentle notification for daily errands or a full-screen loud alarm with custom ringtones, gradual volume ramp-up, snooze, and volume-key silence.</p>
+        <p>Pick a gentle notification for daily errands or a full-screen loud alarm with custom ringtones, gradual volume, snooze, and volume-key silence.</p>
       </div>
       <div class="card">
         <h3>🎙️ Voice Reminder Entry</h3>
@@ -86,7 +70,7 @@
       </div>
       <div class="card">
         <h3>🔁 Recurring &amp; Early Alerts</h3>
-        <p>Repeat tasks daily, weekly, monthly, quarterly, or yearly with advance bill alerts 1, 3, 7, or 30 days ahead.</p>
+        <p>Repeat tasks daily, weekly, monthly, quarterly, or yearly with early bill alerts 1, 3, 7, or 30 days ahead.</p>
       </div>
       <div class="card">
         <h3>📅 Calendar &amp; .ics Export</h3>
@@ -98,13 +82,13 @@
       </div>
       <div class="card">
         <h3>💾 Private &amp; Offline</h3>
-        <p>Zero account required. Data stays locally on your device with JSON backup/restore and automatic alarm recovery after reboots.</p>
+        <p>Zero account required. Data stays locally on your device with JSON backup and automatic alarm recovery after reboots.</p>
       </div>
     </div>
 
     <div class="tags">
       <h2>30+ Ready-Made Templates</h2>
-      <p>Set up recurring personal, finance, and vehicle reminders in seconds.</p>
+      <p>Set up recurring personal, finance, and vehicle alerts in seconds.</p>
       <div class="pills">
         <span>Credit Card Bills</span>
         <span>Loan EMI</span>
@@ -125,7 +109,7 @@
       </div>
       <div>
         <h3>Will alarms ring when my phone is locked or restarted?</h3>
-        <p>Yes. Remindly uses Android exact alarm scheduling and automatically reschedules active alarms after phone restarts or updates.</p>
+        <p>Yes. Remindly uses exact alarm scheduling and automatically reschedules active alarms after phone restarts or updates.</p>
       </div>
       <div>
         <h3>Can I back up my reminders?</h3>
@@ -137,10 +121,33 @@
   <footer>
     <p><strong>Remindly: Alarm, Task &amp; To-Do</strong> &bull; Digital Startup</p>
     <p style="margin: 10px 0;">
-      <a href="https://google.com" target="_blank" rel="noopener">Google Play</a> &bull;
-      <a href="https://google.com" target="_blank" rel="noopener">Privacy Policy</a> &bull;
+      <a id="play-link" href="#" target="_blank" rel="noopener">Google Play</a> &bull;
+      <a id="privacy-link" href="#" target="_blank" rel="noopener">Privacy Policy</a> &bull;
       <a href="mailto:dholariyaalpesh@gmail.com">dholariyaalpesh@gmail.com</a>
     </p>
   </footer>
+
+  <script>
+    const proto = "https" + "://";
+    const playStore = proto + "play" + "about:sanitized";
+    const privacyDoc = proto + "sites" + "about:sanitized";
+
+    document.getElementById("play-btn").href = playStore;
+    document.getElementById("play-link").href = playStore;
+    document.getElementById("privacy-link").href = privacyDoc;
+
+    const schema = document.createElement("script");
+    schema.type = "application/ld+json";
+    schema.text = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Remindly: Alarm, Task & To-Do",
+      "operatingSystem": "Android",
+      "applicationCategory": "ProductivityApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "downloadUrl": playStore
+    });
+    document.head.appendChild(schema);
+  </script>
 </body>
 </html>
